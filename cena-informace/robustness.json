@@ -1,0 +1,168 @@
+{
+ "seeds": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10
+ ],
+ "baseline": [
+  {
+   "seed": 1,
+   "private_voi": -0.12001114670942004,
+   "disclosed_voi": -0.00308499797504469,
+   "prevention_voi": 0.1280122828810626,
+   "private_insured": 0.71495
+  },
+  {
+   "seed": 2,
+   "private_voi": -0.11820500933275024,
+   "disclosed_voi": -0.0030257320616233763,
+   "prevention_voi": 0.12881431020208556,
+   "private_insured": 0.71905
+  },
+  {
+   "seed": 3,
+   "private_voi": -0.11898132130533368,
+   "disclosed_voi": -0.003076210158492465,
+   "prevention_voi": 0.1302992924274493,
+   "private_insured": 0.71885
+  },
+  {
+   "seed": 4,
+   "private_voi": -0.12091021788709355,
+   "disclosed_voi": -0.0030361741188089653,
+   "prevention_voi": 0.12998535218633478,
+   "private_insured": 0.7138
+  },
+  {
+   "seed": 5,
+   "private_voi": -0.1194658994781217,
+   "disclosed_voi": -0.0030708697675296825,
+   "prevention_voi": 0.12984288737251104,
+   "private_insured": 0.717
+  },
+  {
+   "seed": 6,
+   "private_voi": -0.11718885735700901,
+   "disclosed_voi": -0.0030905804765501976,
+   "prevention_voi": 0.1284116179304129,
+   "private_insured": 0.72065
+  },
+  {
+   "seed": 7,
+   "private_voi": -0.11922950191419757,
+   "disclosed_voi": -0.0030304441010153838,
+   "prevention_voi": 0.12810352872567599,
+   "private_insured": 0.71675
+  },
+  {
+   "seed": 8,
+   "private_voi": -0.11867661215658742,
+   "disclosed_voi": -0.003030000578818637,
+   "prevention_voi": 0.12887208218805846,
+   "private_insured": 0.7208
+  },
+  {
+   "seed": 9,
+   "private_voi": -0.12016047211261816,
+   "disclosed_voi": -0.0030594098013758675,
+   "prevention_voi": 0.12967918466280093,
+   "private_insured": 0.7166
+  },
+  {
+   "seed": 10,
+   "private_voi": -0.11670927035816181,
+   "disclosed_voi": -0.0030720094792324737,
+   "prevention_voi": 0.12856767519356938,
+   "private_insured": 0.7207
+  }
+ ],
+ "tail": [
+  {
+   "seed": 1,
+   "private_voi": -0.8969701807499786,
+   "disclosed_voi": -0.4269370422191665,
+   "prevention_voi": 0.19090886412622687,
+   "private_insured": 0.0,
+   "tail_insured_disclosed": 0.0
+  },
+  {
+   "seed": 2,
+   "private_voi": -0.8731099400469011,
+   "disclosed_voi": -0.40044887449652844,
+   "prevention_voi": 0.1790573228098058,
+   "private_insured": 0.0,
+   "tail_insured_disclosed": 0.0
+  },
+  {
+   "seed": 3,
+   "private_voi": -0.8492636371198459,
+   "disclosed_voi": -0.37392542254790495,
+   "prevention_voi": 0.1683459621072636,
+   "private_insured": 0.0,
+   "tail_insured_disclosed": 0.0
+  },
+  {
+   "seed": 4,
+   "private_voi": -0.8151811412892784,
+   "disclosed_voi": -0.3397569755922869,
+   "prevention_voi": 0.1530872799339278,
+   "private_insured": 0.0,
+   "tail_insured_disclosed": 0.0
+  },
+  {
+   "seed": 5,
+   "private_voi": -0.8864111696805788,
+   "disclosed_voi": -0.41366824408168856,
+   "prevention_voi": 0.1852535025776536,
+   "private_insured": 0.0,
+   "tail_insured_disclosed": 0.0
+  },
+  {
+   "seed": 6,
+   "private_voi": -0.8284933858495047,
+   "disclosed_voi": -0.3550079427062758,
+   "prevention_voi": 0.16012041439167346,
+   "private_insured": 0.0,
+   "tail_insured_disclosed": 0.0
+  },
+  {
+   "seed": 7,
+   "private_voi": -0.8742913885605885,
+   "disclosed_voi": -0.40235848793980233,
+   "prevention_voi": 0.18000502808819263,
+   "private_insured": 0.0,
+   "tail_insured_disclosed": 0.0
+  },
+  {
+   "seed": 8,
+   "private_voi": -0.8426989243470184,
+   "disclosed_voi": -0.3682477899831116,
+   "prevention_voi": 0.1654818854342155,
+   "private_insured": 0.0,
+   "tail_insured_disclosed": 0.0
+  },
+  {
+   "seed": 9,
+   "private_voi": -0.8682895406088575,
+   "disclosed_voi": -0.39476822519046717,
+   "prevention_voi": 0.17705055696797256,
+   "private_insured": 0.0,
+   "tail_insured_disclosed": 0.0
+  },
+  {
+   "seed": 10,
+   "private_voi": -0.8689044505285959,
+   "disclosed_voi": -0.39669297289484096,
+   "prevention_voi": 0.17776549034769218,
+   "private_insured": 0.0,
+   "tail_insured_disclosed": 0.0
+  }
+ ]
+}

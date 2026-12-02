@@ -1,0 +1,13 @@
+ABOUT_ME.*
+KICKOFF.md
+setup.sh
+setup.ps1
+node_modules/
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.cache/
+.DS_Store
+Thumbs.db
+docs/podklady/preview-*.png

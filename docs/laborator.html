@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Laboratoř: Cena dokonalé informace</title>
+<style>
+  body {
+    margin: 0;
+    padding: 2rem 1rem;
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    font-size: 17px;
+    line-height: 1.6;
+    color: #222;
+    background: #fff;
+  }
+  main {
+    max-width: 800px;
+    margin: 0 auto;
+  }
+  h1 {
+    font-size: 2rem;
+    margin: 0 0 0.25rem;
+    line-height: 1.2;
+  }
+  .subtitle {
+    font-size: 1.15rem;
+    color: #555;
+    margin: 0 0 2rem;
+  }
+  h2 {
+    font-size: 1.4rem;
+    margin: 2.5rem 0 0.75rem;
+    border-bottom: 1px solid #ddd;
+    padding-bottom: 0.25rem;
+  }
+  h3 {
+    font-size: 1.1rem;
+    margin: 1.5rem 0 0.5rem;
+  }
+  p { margin: 0 0 1rem; }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 1rem 0 0.5rem;
+    font-size: 0.95rem;
+  }
+  th, td {
+    padding: 0.5rem 0.6rem;
+    border-bottom: 1px solid #e3e3e3;
+    text-align: right;
+  }
+  th:first-child, td:first-child { text-align: left; }
+  th {
+    font-weight: 600;
+    border-bottom: 2px solid #999;
+  }
+  caption {
+    caption-side: bottom;
+    text-align: left;
+    font-size: 0.85rem;
+    color: #666;
+    padding-top: 0.4rem;
+  }
+  ol.findings li { margin-bottom: 1.25rem; }
+  figure {
+    margin: 1.5rem 0 2rem;
+  }
+  img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+    border: 1px solid #e3e3e3;
+  }
+  figcaption {
+    font-size: 0.9rem;
+    color: #555;
+    margin-top: 0.4rem;
+  }
+  footer {
+    margin-top: 3rem;
+    padding-top: 1rem;
+    border-top: 1px solid #ddd;
+    font-size: 0.9rem;
+    color: #555;
+  }
+  a { color: #1a5fb4; }
+  @media (prefers-color-scheme: dark) {
+    body { background: #111; color: #e8e8e8; }
+    .subtitle, figcaption, footer, caption { color: #aaa; }
+    th, td { border-color: #333; }
+    th { border-color: #777; }
+    img { border-color: #333; }
+    a { color: #8ab4f8; }
+  }
+</style>
+</head>
+<body>
+<main>
+
+<nav style="display:flex;justify-content:space-between;gap:1rem;font-size:0.9rem;margin-bottom:2rem;">
+  <a href="https://aixp.cz">Domů</a>
+  <span>Ergo (amazon/ergo-1.0) · 2. 12. 2026</span>
+</nav>
+
+<h1>Cena dokonalé informace</h1>
+<p class="subtitle">Kdy přesná informace společnosti škodí — a kdy pomáhá</p>
+
+<p>Pojištění stojí na sdílení rizika mezi lidmi, kteří předem nevědí, koho škoda potká. Jakmile riziko znají, trh se může rozpadnout dvěma různými způsoby: když je zná jen klient, nízká rizika odcházejí z drahého poolu; když je zná pojišťovna, vysoké riziko může zůstat bez pojištění. Hirshleifer (1971) ukázal, že informace může společnost ochudit i tehdy, když každý jednotlivec získá přesnější obraz o svém riziku. Tento stilizovaný model porovnává čtyři režimy: společný pool za jednu cenu (veil), privátní znalost rizika jedincem (private), znalost rizika pojišťovnou (disclosed) a znalost rizika s možností prevence (disclosed + prevence). Populace má 20 000 jedinců, CRRA užitek s g = 2 a pojistné s loadingem 10 %.</p>
+
+<h2>Hlavní výsledky (default parametry)</h2>
+
+<table>
+  <thead>
+    <tr>
+      <th>Režim</th>
+      <th>CE</th>
+      <th>VOI (% W)</th>
+      <th>Podíl pojištěných</th>
+      <th>Pojistné (kupující)</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>veil (společný pool)</td>
+      <td>0,98903</td>
+      <td>0,000</td>
+      <td>100 %</td>
+      <td>0,01097</td>
+    </tr>
+    <tr>
+      <td>private (zná jedinec)</td>
+      <td>0,98783</td>
+      <td>−0,120</td>
+      <td>71,6 %</td>
+      <td>0,01325</td>
+    </tr>
+    <tr>
+      <td>disclosed (zná pojišťovna)</td>
+      <td>0,98900</td>
+      <td>−0,003</td>
+      <td>100 %</td>
+      <td>0,01097</td>
+    </tr>
+    <tr>
+      <td>disclosed + prevence</td>
+      <td>0,99031</td>
+      <td>+0,128</td>
+      <td>100 %</td>
+      <td>0,00714</td>
+    </tr>
+  </tbody>
+  <caption>VOI = (CE režimu − CE veil) / W · 100, v procentních bodech bohatství. Pojistné je průměr přes kupující.</caption>
+</table>
+
+<h2>Tři zjištění</h2>
+
+<ol class="findings">
+  <li>
+    <h3>Zákaz bez povinného poolu je horší než povolení</h3>
+    <p>Když každý zná své riziko, ale pojišťovna ne, spirála adverzní selekce zvedne cenu o 21 % (z 0,01097 na 0,01325). Zůstane pojištěno jen 71,6 % lidí a blahobyt klesne o 0,12 p. b. bohatství oproti společnému poolu. Když pojišťovna zná riziko a cena je individuální, ztráta je jen −0,003 p. b.</p>
+    <p>Záleží i na tom, kolik lidí test zná. V tail scénáři privátní trh při podílu testovaných kolem 68 % zkolabuje úplně; těsně předtím už je pojištěna jen menšina. Moratorium proto potřebuje víc než zákaz — potřebuje sdílení rizika a prevenci.</p>
+  </li>
+  <li>
+    <h3>Individuální ceny přerozdělují</h3>
+    <p>V režimu disclosed získává nejnižší decil rizika +0,74 p. b. a nejvyšší decil ztrácí −1,14 p. b. Nízká rizika získávají, vysoká ztrácejí.</p>
+    <p>Ve scénáři s vysoce penetrantním ocasem (1 % lidí s p = 0,9) zůstane v režimu disclosed nepojištěno 100 % těchto nosičů: individuální premium 0,495 je vyšší než jejich práh 0,474. Hodnota informace je u disclosed −0,361, u private −0,834 (spirála zkolabovala) a u disclosed + prevence +0,162 p. b.</p>
+  </li>
+  <li>
+    <h3>Referendum: ex ante proti, ex post většina pro</h3>
+    <p>Před zjištěním svého rizika by všichni hlasovali pro společný pool proti režimu disclosed. Po zjištění rizika se pro disclosed vyslovuje 56,5 % lidí: většina má nižší riziko než průměr, a proto v individuálních cenách získává. V tail scénáři je to 90,8 %, přestože 0,93 % nosičů vysokého rizika zůstane bez pojištění a ztratí nejvíc. Většina ex post tedy není totéž co blahobyt ex ante.</p>
+  </li>
+</ol>
+
+<h2>Obrázky</h2>
+
+<figure>
+  <img src="figures/01_spirala.png" alt="Dva grafy: premium a podíl pojištěných v privátním režimu při iteracích ceny, cena roste a podíl pojištěných klesá na 71,6 %.">
+  <figcaption>Spirála adverzní selekce v režimu private: premium a podíl pojištěných po iteracích.</figcaption>
+</figure>
+
+<figure>
+  <img src="figures/02_hodnota_informace.png" alt="Sloupcový graf hodnoty informace pro režimy private, disclosed a disclosed + prevence: záporná, téměř nulová a kladná hodnota.">
+  <figcaption>Hodnota informace v % bohatství pro tři režimy proti veil.</figcaption>
+</figure>
+
+<figure>
+  <img src="figures/03_decily.png" alt="Sloupcový graf změny jistotního ekvivalentu podle decilů rizika: nejnižší decil získává, nejvyšší ztrácí.">
+  <figcaption>Kdo získává a kdo ztrácí: změna jistotního ekvivalentu oproti veil podle decilů rizika.</figcaption>
+</figure>
+
+<figure>
+  <img src="figures/06_kvalita_testu.png" alt="Graf hodnoty informace v závislosti na kvalitě testu rho od 0 do 1; s prevencí hodnota roste od nuly, bez prevence zůstává záporná.">
+  <figcaption>Kvalita testu: hodnota informace při částečně informativním testu (ρ = 0 bez informace, ρ = 1 dokonalý test).</figcaption>
+</figure>
+
+<figure>
+  <img src="figures/07_referendum.png" alt="Sloupcový graf podílu lidí, kteří preferují režim před společným poolem ex post: private 18,7 %, disclosed 56,5 %, disclosed + prevence 63 %.">
+  <figcaption>Referendum: podíl lidí, kteří po zjištění svého rizika preferují režim před společným poolem.</figcaption>
+</figure>
+
+<figure>
+  <img src="figures/08_tail.png" alt="Dva grafy pro tail scénář: hodnota informace pro private, disclosed a disclosed + prevence, a podíl pojištěných, kde disclosed má 99 % a private 0 %.">
+  <figcaption>Scénář s vysoce penetrantním ocasem (p = 0,9 u 1 % lidí): hodnota informace a podíl pojištěných.</figcaption>
+</figure>
+
+<figure>
+  <img src="figures/09_uptake.png" alt="Grafy hodnoty informace a podílu pojištěných v závislosti na podílu testovaných; u běžných rizik private postupně klesá, disclosed zůstává poblíž nuly.">
+  <figcaption>Penetrace testování u běžných rizik: hodnota informace a podíl pojištěných podle podílu testovaných.</figcaption>
+</figure>
+
+<figure>
+  <img src="figures/10_uptake_tail.png" alt="Grafy pro tail scénář: s rostoucím podílem testovaných private ztrácí pojištěné a při 68 % testovaných trh zkolabuje.">
+  <figcaption>Penetrace testování v tail scénáři: kritický podíl testovaných, při kterém se privátní trh zhroutí.</figcaption>
+</figure>
+
+<footer>
+  <p>Stilizovaný model, ne predikce. <a href="index.html">Popularizační stránka</a>. Podrobnosti v <a href="podklady/REPORT.md">REPORT.md</a> a <a href="podklady/README.md">README.md</a>. Zdroje jsou v <a href="podklady/SOURCES.md">SOURCES.md</a>.</p>
+</footer>
+
+</main>
+<script data-goatcounter="https://aixp.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>
